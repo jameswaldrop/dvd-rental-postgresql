@@ -1,0 +1,6 @@
+CREATE OR REPLACE FUNCTION get_rental_month(p_date TIMESTAMP)
+RETURNS VARCHAR AS $$
+BEGIN
+    RETURN TO_CHAR(p_date, 'Month YYYY');
+END;
+$$ LANGUAGE plpgsql;
